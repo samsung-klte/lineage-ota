@@ -1,0 +1,13 @@
+{
+  "response": [
+    {
+      "datetime": 1798759597,
+      "filename": "lineage-20.0-20261231-UNOFFICIAL-klte.zip",
+      "id": "8810c8b39a7da859ba074e8d1d2682205a3b93bce6453c7ce7748598361adacd",
+      "romtype": "UNOFFICIAL",
+      "size": 738612965,
+      "url": "https://github.com/samsung-klte/lineage-ota/releases/download/lineage-20.0-20261231/lineage-20.0-20261231-UNOFFICIAL-klte.zip",
+      "version": "20.0"
+    }
+  ]
+}
